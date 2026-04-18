@@ -44,3 +44,5 @@ class Estudiante:
     def cumpleaños(self):
         self.__edad+=1
         print(f"Feliz Cumpleaños {self.__nombre}¡, acabas de cumplir {self.__edad}")
+
+alumno=Estudiante("Emilio","2099253","1126","23","FACPYA",20)
