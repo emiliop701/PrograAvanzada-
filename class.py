@@ -41,4 +41,6 @@ class Estudiante:
         print("Grupo: ",self.__grupo)
         print("Escuela: ",self.__escuela)
     
-
+    def cumpleaños(self):
+        self.__edad+=1
+        print(f"Feliz Cumpleaños {self.__nombre}¡, acabas de cumplir {self.__edad}")
