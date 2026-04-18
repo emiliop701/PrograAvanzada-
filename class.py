@@ -20,11 +20,18 @@ class Estudiante:
     def set_nombre(self,nuevo):
         self.__nombre=nuevo
     def set_matricula(self,nuevo):
-        self.__nombre=nuevo
+        self.__matricula=nuevo
     def set_salon(self,nuevo):
         self.__salon=nuevo
     def set_grupo(self,nuevo):
-        self.__salon=nuevo
+        self.__grupo=nuevo
     def set_escuela(self,nuevo):
         self.__escuela=nuevo
+    
+    def info(self):
+        print("Nombre del alumno: ",self.__nombre)
+        print("Matricula: ",self.__matricula)
+        print("Salon: ",self.__salon)
+        print("Grupo: ",self.__grupo)
+        print("Escuela: ",self.__escuela)
         
