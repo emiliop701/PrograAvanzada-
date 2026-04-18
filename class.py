@@ -50,3 +50,5 @@ alumno=Estudiante("Emilio","2099253","1126","23","FACPYA",20)
 print(alumno.get_salon())
 alumno.set_salon(1125)
 print(alumno.get_salon())
+
+alumno.info()
