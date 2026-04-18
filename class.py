@@ -52,3 +52,5 @@ alumno.set_salon(1125)
 print(alumno.get_salon())
 
 alumno.info()
+
+alumno.cumpleaños()
