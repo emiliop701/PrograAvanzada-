@@ -17,3 +17,14 @@ class Estudiante:
     def get_escuela(self):
         return self.__escuela
     
+    def set_nombre(self,nuevo):
+        self.__nombre=nuevo
+    def set_matricula(self,nuevo):
+        self.__nombre=nuevo
+    def set_salon(self,nuevo):
+        self.__salon=nuevo
+    def set_grupo(self,nuevo):
+        self.__salon=nuevo
+    def set_escuela(self,nuevo):
+        self.__escuela=nuevo
+        
