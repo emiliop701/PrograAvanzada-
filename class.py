@@ -1,6 +1,7 @@
 class Estudiante:
-    def __init__(self,nombre,matricula,salon,grupo,escuela):
+    def __init__(self,nombre,matricula,salon,grupo,escuela,edad):
         self.__nombre=nombre
+        self.__edad=edad
         self.__matricula=matricula
         self.__salon=salon
         self.__grupo=grupo
@@ -8,6 +9,8 @@ class Estudiante:
 
     def get_nombre(self):
         return self.__nombre
+    def get_edad(self):
+        return self.__edad
     def get_matricula(self):
         return self.__matricula
     def get_salon(self):
@@ -19,6 +22,8 @@ class Estudiante:
     
     def set_nombre(self,nuevo):
         self.__nombre=nuevo
+    def set_edad(self,nuevo):
+        self.__edad=nuevo
     def set_matricula(self,nuevo):
         self.__matricula=nuevo
     def set_salon(self,nuevo):
@@ -30,8 +35,10 @@ class Estudiante:
     
     def info(self):
         print("Nombre del alumno: ",self.__nombre)
+        print("Edad: ",self.__edad)
         print("Matricula: ",self.__matricula)
         print("Salon: ",self.__salon)
         print("Grupo: ",self.__grupo)
         print("Escuela: ",self.__escuela)
-        
+    
+
